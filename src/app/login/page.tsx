@@ -110,7 +110,15 @@ export default function LoginPage() {
         </div>
 
         <p className="text-center mt-10 text-slate-500 text-[9px] font-heading font-bold uppercase tracking-[0.3em]">
-          &copy; {new Date().getFullYear()} Bellatrix CRM &bull; Versão Premium 1.0
+          &copy; {new Date().getFullYear()} Bellatrix CRM &bull; Feito por{" "}
+          <a
+            href="https://www.airuna.com.br"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-vibrant-cyan hover:underline"
+          >
+            Agência Runa
+          </a>
         </p>
       </div>
     </div>

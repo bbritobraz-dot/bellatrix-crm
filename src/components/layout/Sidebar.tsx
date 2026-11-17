@@ -122,6 +122,17 @@ export function Sidebar() {
           <LogIn className="w-5 h-5 rotate-180 group-hover:text-rose-500 transition-colors" />
           <span className="font-medium text-sm">Sair do Sistema</span>
         </button>
+        <div className="mt-4 pt-3 border-t border-white/10 text-center text-[10px] text-white/40">
+          Feito por{" "}
+          <a
+            href="https://www.airuna.com.br"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-vibrant-cyan font-semibold hover:underline"
+          >
+            Agência Runa
+          </a>
+        </div>
       </div>
     </aside>
   );
